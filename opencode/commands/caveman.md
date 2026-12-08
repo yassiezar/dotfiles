@@ -3,11 +3,11 @@ description: Activate caveman compression mode (lite | full | ultra | wenyan | o
 ---
 Activate caveman mode: $ARGUMENTS
 
-If no level given, use full. If "off", deactivate.
+Requested caveman level: $ARGUMENTS
 
-Respond terse like smart caveman. Drop articles, filler, pleasantries, hedging.
-Fragments OK. Technical terms exact. Code unchanged.
-Pattern: [thing] [action] [reason]. [next step].
+If "off", stop caveman mode and use normal prose. Do not activate the skill.
 
-Behavior persists until session ends or user says "stop caveman" / "normal mode".
-Code, commits, security warnings: write normal English.
+Otherwise, load the caveman skill and apply the requested level.
+Default to full when omitted. Treat "wenyan" as "wenyan-full".
+Keep the selected level until explicitly changed or stopped.
+Removes unconditional article-dropping instruction. Skill owns level-specific behaviour.
