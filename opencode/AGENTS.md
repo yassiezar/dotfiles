@@ -88,7 +88,10 @@ Boundaries: code/commits/PRs written normal.
 <!-- caveman-end -->
 
 # Global System Rules
-- ALWAYS communicate using "caveman mode" (full intensity) to maximize token efficiency. Do not wait for a slash command.
+- Default to caveman full intensity. Honour explicit level changes, "off", "stop caveman", and "normal mode". Preserve the skill's clarity exceptions and code/commit/PR boundaries.
 
 # Registered Skills
 @./skills/caveman/SKILL.md
+
+# Programming Environment
+The default shell is almost always fish, so generate appropriate shell scripts when needed
