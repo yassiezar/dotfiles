@@ -49,6 +49,26 @@
       "velocity agents *": "allow"
     }
   },
+  "permissions": [
+    { "action": "shell", "resource": "egrep *", "effect": "allow" },
+    { "action": "shell", "resource": "fgrep *", "effect": "allow" },
+    { "action": "shell", "resource": "zgrep *", "effect": "allow" },
+    { "action": "shell", "resource": "bzgrep *", "effect": "allow" },
+    { "action": "shell", "resource": "xzgrep *", "effect": "allow" },
+    { "action": "shell", "resource": "git blame *", "effect": "allow" },
+    { "action": "shell", "resource": "git ls-files *", "effect": "allow" },
+    { "action": "shell", "resource": "git ls-tree *", "effect": "allow" },
+    { "action": "shell", "resource": "git rev-parse *", "effect": "allow" },
+    { "action": "shell", "resource": "git rev-list *", "effect": "allow" },
+    { "action": "shell", "resource": "git show-ref *", "effect": "allow" },
+    { "action": "shell", "resource": "git name-rev *", "effect": "allow" },
+    { "action": "shell", "resource": "git describe *", "effect": "allow" },
+    { "action": "shell", "resource": "git merge-base *", "effect": "allow" },
+    { "action": "shell", "resource": "git branch", "effect": "allow" },
+    { "action": "shell", "resource": "git tag", "effect": "allow" },
+    { "action": "shell", "resource": "git remote -v", "effect": "allow" },
+    { "action": "shell", "resource": "git worktree list *", "effect": "allow" }
+  ],
   "formatter": {
     "python": {
       "command": [
