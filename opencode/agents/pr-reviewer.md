@@ -8,7 +8,9 @@ variant: high
 permission:
   read: allow
   bash:
-    "*": deny
+    "*": ask
+    "gh *": deny
+    "git *": deny
     "gh pr *": deny
     "gh api *": deny
     "gh pr view": allow
