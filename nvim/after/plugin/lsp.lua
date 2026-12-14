@@ -103,6 +103,7 @@ require('mason-lspconfig').setup({
     'gopls',
     'ruff',
     'pyright',
+    'ts_ls',
   },
 })
 
