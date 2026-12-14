@@ -7,16 +7,14 @@ vim.api.nvim_create_autocmd('PackChanged', {
     end
 
     if name == 'telescope-fzf-native.nvim' then
-      vim.system({ 'make' }, { cwd = ev.data.path }):wait()
+      local result = vim.system(
+        { 'make' },
+        { cwd = ev.data.path, text = true }
+      ):wait()
+      assert(result.code == 0, result.stderr .. result.stdout)
     elseif name == 'nvim-treesitter' then
       if not ev.data.active then vim.cmd.packadd(name) end
       vim.cmd('TSUpdate')
-    elseif name == 'catppuccin' then
-      if not ev.data.active then vim.cmd.packadd(name) end
-      vim.cmd('CatppuccinCompile')
-    elseif name == 'mason.nvim' then
-      if not ev.data.active then vim.cmd.packadd(name) end
-      vim.cmd('MasonUpdate')
     end
   end,
 })

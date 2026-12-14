@@ -7,11 +7,7 @@ require("nvim_config.nvim_tree")
 require("nvim_config.formatting")
 require("nvim_config.snippet")
 require("nvim_config.lint")
-require("nvim_config.ai")
 require("nvim_config.git")
-
--- Load if on a Mathworks machine
-require("nvim_config.mathworks")
 
 -- vim.api.nvim_create_autocmd({ "BufEnter", "BufWritePost", "InsertLeave" }, {
 -- Autocmd to close quickfix upon selecting an item
@@ -40,7 +36,6 @@ vim.api.nvim_set_keymap('i', '<A-j>', '<esc>:m .+1<cr>==gi', opts)
 vim.api.nvim_set_keymap('i', '<A-k>', '<esc>:m .-2<cr>==gi', opts)
 vim.api.nvim_set_keymap('v', '<A-j>', ":m '>+1<cr>gv=gv", opts)
 vim.api.nvim_set_keymap('v', '<A-k>', ":m '<-2<cr>gv=gv", opts)
-vim.api.nvim_set_keymap('n',  '<leader>doc', '<cmd>lua require("neogen").generate()<cr>', opts)
 
 -- Global copy and paste
 vim.api.nvim_set_keymap('n', "<leader>y", [["+y]], opts)
