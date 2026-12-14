@@ -56,7 +56,6 @@ vim.pack.add({
   gh('yamatsum/nvim-cursorline'),
 
   -- LSP & Completion
-  gh('VonHeikemen/lsp-zero.nvim'),
   gh('williamboman/mason.nvim'),
   gh('williamboman/mason-lspconfig.nvim'),
   gh('neovim/nvim-lspconfig'),
