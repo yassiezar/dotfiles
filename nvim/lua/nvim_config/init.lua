@@ -1,5 +1,5 @@
 require("nvim_config.set")
-require("nvim_config.packer")
+require("nvim_config.packages")
 require("nvim_config.statusline")
 require("nvim_config.telescope")
 require("nvim_config.barbar")
