@@ -5,7 +5,7 @@
     "openai": {
       "orchestrator": {
         "model": "openai/gpt-6.3-sol",
-        "variant": "high",
+        "variant": "medium",
         "skills": [
           "*"
         ],
@@ -15,7 +15,7 @@
         ]
       },
       "oracle": {
-        "model": "openai/gpt-6.3-astra",
+        "model": "openai/gpt-6.3-sol",
         "variant": "high",
         "skills": [
           "simplify"
@@ -35,7 +35,7 @@
         "model": "openai/gpt-6.3-luna",
         "variant": "low",
         "skills": [],
-        "mcps": []
+        "mcps": [ "context7", "gh_grep" ]
       },
       "designer": {
         "model": "openai/gpt-6.3-luna",
@@ -46,8 +46,8 @@
         ]
       },
       "fixer": {
-        "model": "openai/gpt-6.3-luna",
-        "variant": "high",
+        "model": "openai/gpt-6.3-sol",
+        "variant": "low",
         "skills": [],
         "mcps": [
           "firefox-devtools"
@@ -64,21 +64,21 @@
         "mcps": []
       },
       "oracle": {
-        "model": "opencode-go/qwen3.7-max",
-        "variant": "max",
+        "model": "opencode-go/qwen3.8-max",
+        "variant": "xhigh",
         "skills": [
           "simplify"
         ],
         "mcps": []
       },
       "explorer": {
-        "model": "opencode-go/deepseek-v4-flash",
+        "model": "opencode-go/deepseek-v4.1-flash",
         "variant": "high",
         "skills": [],
-        "mcps": []
+        "mcps": [ "context7", "gh_grep" ]
       },
       "librarian": {
-        "model": "opencode-go/deepseek-v4-flash",
+        "model": "opencode-go/deepseek-v4.1-flash",
         "variant": "high",
         "skills": [],
         "mcps": [
@@ -93,7 +93,7 @@
         ]
       },
       "fixer": {
-        "model": "opencode-go/deepseek-v4-flash",
+        "model": "opencode-go/deepseek-v4.1-flash",
         "variant": "high",
         "skills": [],
         "mcps": [
