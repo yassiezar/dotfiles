@@ -1,11 +1,5 @@
 fzf_configure_bindings --directory=\cf
 
-# ROS2
-if test -e ~/ros_workspaces
-  bass source ~/ros_workspaces/ros2_humble/install/local_setup.bash
-  register-python-argcomplete --shell fish ros2 | source
-end
-
 # Enable the z command
 zoxide init fish | source
 
@@ -70,7 +64,6 @@ set -g BAT_THEME "Monokai Extended Origin"
 
 # Source Kubernetes aliases
 source $HOME/.config/fish/functions/k.fish
-
 
 # Added by Antigravity CLI installer
 set -gx PATH "/home/jaycee/.local/bin" $PATH
