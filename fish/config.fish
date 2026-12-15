@@ -57,7 +57,7 @@ and not set -q TMUX
 # exec tmux
 end
 
-set -g TALOSCONFIG /home/jaycee/workspace/FruitCast/fc-talos/talosconfig
+set -g TALOSCONFIG $HOME/workspace/FruitCast/fc-talos/talosconfig
 
 # Bat theme
 set -g BAT_THEME "Monokai Extended Origin"
@@ -65,5 +65,13 @@ set -g BAT_THEME "Monokai Extended Origin"
 # Source Kubernetes aliases
 source $HOME/.config/fish/functions/k.fish
 
-# Added by Antigravity CLI installer
-set -gx PATH "/home/jaycee/.local/bin" $PATH
+for p in \
+    "$HOME/.local/bin" \
+    "$HOME/.cargo/bin" \
+    "$HOME/go/bin" \
+    "$HOME/.npm/bin" \
+    "$HOME/.npm-global/bin"
+    if test -d "$p"
+        fish_add_path -g "$p"
+    end
+end
