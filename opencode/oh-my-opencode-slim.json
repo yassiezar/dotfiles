@@ -23,7 +23,7 @@
         "mcps": []
       },
       "librarian": {
-        "model": "openai/gpt-6.1-luna",
+        "model": "openai/gpt-6-luna",
         "variant": "low",
         "skills": [],
         "mcps": [
@@ -32,13 +32,13 @@
         ]
       },
       "explorer": {
-        "model": "openai/gpt-6.1-luna",
+        "model": "openai/gpt-6-luna",
         "variant": "low",
         "skills": [],
         "mcps": [ "context7", "gh_grep" ]
       },
       "designer": {
-        "model": "openai/gpt-6.1-luna",
+        "model": "openai/gpt-6.2-sol",
         "variant": "medium",
         "skills": [],
         "mcps": [
@@ -46,62 +46,69 @@
         ]
       },
       "fixer": {
-        "model": "openai/gpt-6.2-sol",
-        "variant": "low",
-        "skills": [],
-        "mcps": [
-          "firefox-devtools"
-        ]
-      }
-    },
-    "opencode-go": {
-      "orchestrator": {
-        "model": "opencode-go/minimax-m3",
-        "variant": "thinking",
-        "skills": [
-          "*"
-        ],
-        "mcps": []
-      },
-      "oracle": {
-        "model": "opencode-go/qwen3.8-max",
-        "variant": "xhigh",
-        "skills": [
-          "simplify"
-        ],
-        "mcps": []
-      },
-      "explorer": {
-        "model": "opencode-go/deepseek-v4.1-flash",
-        "variant": "high",
-        "skills": [],
-        "mcps": [ "context7", "gh_grep" ]
-      },
-      "librarian": {
-        "model": "opencode-go/deepseek-v4.1-flash",
-        "variant": "high",
-        "skills": [],
-        "mcps": [
-          "context7"
-        ]
-      },
-      "designer": {
-        "model": "opencode-go/kimi-k2.7-code",
-        "skills": [],
-        "mcps": [
-          "firefox-devtools"
-        ]
-      },
-      "fixer": {
-        "model": "opencode-go/deepseek-v4.1-flash",
-        "variant": "high",
+        "model": "openai/gpt-6.1-terra",
+        "variant": "medium",
         "skills": [],
         "mcps": [
           "firefox-devtools"
         ]
       },
       "observer": {
-        "model": "opencode-go/mimo-v2.5",
+        "model": "openai/gpt-6-luna",
+        "variant": "low",
+        "skills": [],
+        "mcps": []
+      }
+    },
+    "opencode-go": {
+      "orchestrator": {
+        "model": "opencode-go/minimax-m4",
+        "variant": "medium",
+        "skills": [
+          "*"
+        ],
+        "mcps": []
+      },
+      "oracle": {
+        "model": "opencode-go/kimi-k3.1-pro",
+        "variant": "high",
+        "skills": [
+          "simplify"
+        ],
+        "mcps": []
+      },
+      "explorer": {
+        "model": "opencode-go/muse-ember-1.1",
+        "variant": "low",
+        "skills": [],
+        "mcps": [ "context7", "gh_grep" ]
+      },
+      "librarian": {
+        "model": "opencode-go/muse-ember-1.1",
+        "variant": "low",
+        "skills": [],
+        "mcps": [
+          "context7"
+        ]
+      },
+      "designer": {
+        "model": "opencode-go/minimax-m4",
+        "variant": "medium",
+        "skills": [],
+        "mcps": [
+          "firefox-devtools"
+        ]
+      },
+      "fixer": {
+        "model": "opencode-go/claude-haiku-5-5",
+        "variant": "medium",
+        "skills": [],
+        "mcps": [
+          "firefox-devtools"
+        ]
+      },
+      "observer": {
+        "model": "opencode-go/mimo-v2.6-flash",
         "skills": [],
         "mcps": []
       }
