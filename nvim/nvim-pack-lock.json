@@ -130,7 +130,8 @@
     },
     "nvim-treesitter": {
       "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
-      "src": "https://github.com/nvim-treesitter/nvim-treesitter"
+      "src": "https://github.com/nvim-treesitter/nvim-treesitter",
+      "version": "'main'"
     },
     "nvim-web-devicons": {
       "rev": "f7a6f1276208888ccea56ffb0f28cf4262b6b3ba",
