@@ -49,7 +49,7 @@ vim.pack.add({
   -- UI (Statusline, Tabline, File Tree, Highlighting)
   gh('nvim-lualine/lualine.nvim'),
   gh('romgrk/barbar.nvim'),
-  gh('nvim-treesitter/nvim-treesitter'),
+  { src = gh('nvim-treesitter/nvim-treesitter'), version = 'main' },
   gh('nvim-tree/nvim-tree.lua'),
   gh('yamatsum/nvim-cursorline'),
 
