@@ -58,12 +58,24 @@
         "variant": "low",
         "skills": [],
         "mcps": []
+      },
+      "gatekeeper": {
+        "model": "openai/gpt-6.1-terra",
+        "variant": "high"
+      },
+      "pr-reviewer": {
+        "model": "openai/gpt-6.1-terra",
+        "variant": "high"
+      },
+      "pr-feedback-responder": {
+        "model": "openai/gpt-6.1-terra",
+        "variant": "high"
       }
     },
     "opencode-go": {
       "orchestrator": {
-        "model": "opencode-go/minimax-m4",
-        "variant": "medium",
+        "model": "opencode-go/hy4",
+        "variant": "high",
         "skills": [
           "*"
         ],
@@ -78,30 +90,28 @@
         "mcps": []
       },
       "explorer": {
-        "model": "opencode-go/muse-ember-1.1",
-        "variant": "low",
+        "model": "opencode-go/mimo-v2.6-flash",
         "skills": [],
         "mcps": [ "context7", "gh_grep" ]
       },
       "librarian": {
-        "model": "opencode-go/muse-ember-1.1",
-        "variant": "low",
+        "model": "opencode-go/mimo-v2.6-flash",
         "skills": [],
         "mcps": [
           "context7"
         ]
       },
       "designer": {
-        "model": "opencode-go/minimax-m4",
-        "variant": "medium",
+        "model": "opencode-go/hy4",
+        "variant": "high",
         "skills": [],
         "mcps": [
           "firefox-devtools"
         ]
       },
       "fixer": {
-        "model": "opencode-go/claude-haiku-5-5",
-        "variant": "medium",
+        "model": "opencode-go/hy4",
+        "variant": "high",
         "skills": [],
         "mcps": [
           "firefox-devtools"
@@ -111,13 +121,22 @@
         "model": "opencode-go/mimo-v2.6-flash",
         "skills": [],
         "mcps": []
+      },
+      "gatekeeper": {
+        "model": "opencode-go/hy4",
+        "variant": "high"
+      },
+      "pr-reviewer": {
+        "model": "opencode-go/hy4",
+        "variant": "high"
+      },
+      "pr-feedback-responder": {
+        "model": "opencode-go/mimo-v2.6-flash"
       }
     }
   },
   "agents": {
     "gatekeeper": {
-      "model": "openai/gpt-6.1-terra",
-      "variant": "high",
       "skills": [],
       "mcps": [],
       "prompt": "Read agents/gatekeeper.md first and follow it exactly. Review only explicitly supplied files or diffs before a remote Pull Request exists. Do not inspect local Git state or run Git; state unavailable repository context as a scope limitation. Remain read-only: never use GitHub, edit files, or delegate tasks.",
@@ -130,8 +149,6 @@
       "orchestratorPrompt": "@gatekeeper Route reviews of explicitly supplied local files or diffs here, including final supplied-material review before reporting implementation success. This agent owns supplied material only and has no local Git inspection capability. Route remote GitHub Pull Request review, a Pull Request URL or number, and requested inspection of GitHub Pull Request changes or metadata to @pr-reviewer. Exclude security-only audits and routine implementation. Normal agents have no Bash access; only PR agents may perform constrained read-only GitHub inspection. All agents must never post, reply, approve, request changes, merge, label, close, reopen, or otherwise mutate GitHub; return draft text only. PR reviewers remain read-only."
     },
     "pr-reviewer": {
-      "model": "openai/gpt-6.1-terra",
-      "variant": "high",
       "skills": [],
       "mcps": [],
       "prompt": "Read agents/pr-reviewer.md first and follow it exactly. Review the supplied remote GitHub Pull Request URL or number, or current Pull Request context, using only constrained read-only gh CLI commands. Never run Git, use a local checkout or worktree, alter files, write code, edit the Pull Request, post comments, delegate tasks, or run destructive commands.",
@@ -230,8 +247,6 @@
       "orchestratorPrompt": "@pr-reviewer Route remote GitHub Pull Request reviews here. Use for Pull Request URLs or numbers, current Pull Request review, and requested inspection of GitHub Pull Request changes, metadata, commits, linked issues, or checks. Use constrained read-only gh CLI commands only; no Git, local checkout, or worktree. Route supplied local files or diffs to @gatekeeper. Exclude security-only audits and routine implementation. Normal agents have no Bash access; only PR agents may perform constrained read-only GitHub inspection. All agents must never post, reply, approve, request changes, merge, label, close, reopen, or otherwise mutate GitHub; return draft text only. PR reviewers remain read-only."
     },
     "pr-feedback-responder": {
-      "model": "openai/gpt-6.1-terra",
-      "variant": "high",
       "skills": [],
       "mcps": [],
       "prompt": "Read agents/pr-feedback-responder.md first and follow it exactly. Triage feedback on the supplied remote GitHub Pull Request URL or number, or current Pull Request context, using only constrained read-only gh CLI commands. Never run Git, use a local checkout or worktree, alter files, write code, edit the Pull Request, post replies, resolve threads, delegate tasks, or run destructive commands.",
